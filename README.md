@@ -119,5 +119,13 @@ The global **Enterprise Information Management (EIM)** market is estimated at **
 ## 🤝 How to Contribute
 Contributions are welcome! Please open a Pull Request to add new Enterprise Information Management (EIM) SaaS platforms or open-source projects, update pricing/metrics, or improve descriptions.
 
+## 💖 Support
+Thank you for exploring **Awesome Enterprise Information Management (EIM)**! If you found this repository helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute improvements
+- 📢 **Share** it with your team, data governance community, or network
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
 ## ⚖️ Disclaimer
 Information, pricing, and company metrics are compiled from public sources and vendor documentation for informational purposes only. Verify directly with vendors before making procurement decisions.
+
