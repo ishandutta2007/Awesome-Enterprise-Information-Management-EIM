@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[SAP Enterprise Information Management (EIM & Datasphere)](https://sap.com)**  
-
-  Enterprise information governance suite uniting SAP Master Data Governance (MDG), SAP Information Steward data quality, Data Services ETL, and SAP Datasphere semantic cataloging.
-
-
-
-- **[Informatica Intelligent Data Management Cloud (IDMC)](https://informatica.com)**  
-
-  Comprehensive cloud EIM platform powered by CLAIRE AI offering Master Data Management (MDM), Cloud Data Governance & Catalog, Data Quality, and high-scale Data Integration.
-
-
-
-- **[OpenText Content Cloud & Extended ECM](https://opentext.com)**  
-
-  Industry-leading Enterprise Information Management suite governing unstructured content, records lifecycle compliance, digital archiving, and SAP/Salesforce document integration.
-
-
-
-- **[Collibra Data Intelligence Platform](https://collibra.com)**  
-
-  Enterprise data governance, active metadata catalog, automated lineage, and data privacy platform providing business glossaries, stewardship workflows, and AI governance policies.
-
-
-
-- **[Alation](https://alation.com)**  
-
-  Enterprise data intelligence and active data catalog platform featuring behavioral usage analytics, automated lineage, policy management, and AI-assisted data discovery.
-
-
-
-- **[Qlik Talend Cloud (Data Integration & Quality)](https://qlik.com)**  
-
-  Unified EIM platform combining real-time CDC data integration, automated data quality profiling, Talend Trust Score™, and active metadata cataloging.
-
-
-
-- **[Precisely (Data Integrity Suite)](https://precisely.com)**  
-
-  Enterprise data integrity platform uniting Master Data Management, data quality, data governance, spatial location intelligence, and curated data enrichment.
-
-
-
-- **[Boomi Enterprise Platform](https://boomi.com)**  
-
-  Cloud-native iPaaS and information management suite combining low-code application/data integration, Master Data Hub synchronization, API management, and B2B/EDI workflows.
-
-
-
-- **[Ataccama ONE](https://ataccama.com)**  
-
-  AI-powered unified data management platform combining automated data quality, Master Data Management, reference data, data catalog, and lineage in a single fabric.
-
-
-
-- **[IBM InfoSphere & IBM Knowledge Catalog](https://ibm.com)**  
-
-  Enterprise information integration, Master Data Management (MDM), InfoSphere DataStage ETL, and active metadata governance platform for hybrid cloud environments.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[IBM InfoSphere & IBM Knowledge Catalog](https://ibm.com)** | Enterprise information integration, Master Data Management (MDM), InfoSphere DataStage ETL, and active metadata governance platform for hybrid cloud environments. | ~$25,440/year (Essentials/Standard tier on AWS Marketplace) | 30-day free trial (Cloud Pak for Data); Lite tier limited to 1 primary catalog and capped non-connection assets | $67.54B annual revenue |
+| **[SAP Enterprise Information Management (EIM & Datasphere)](https://sap.com)** | Enterprise information governance suite uniting SAP Master Data Governance (MDG), SAP Information Steward data quality, Data Services ETL, and SAP Datasphere semantic cataloging. | Consumption-based Capacity Units (CUs) via SAP BTP (Pay-As-You-Go / CPEA) | 30-day basic trial (shared tenant with sample data; excludes admin rights, MDM, and full production features) | ~$41.6B (€36.8B) annual revenue |
+| **[OpenText Content Cloud & Extended ECM](https://opentext.com)** | Industry-leading Enterprise Information Management suite governing unstructured content, records lifecycle compliance, digital archiving, and SAP/Salesforce document integration. | ~$580/user/year (Express Plan X1) | 30-day free trial (Core Content), limited to 1 GB storage per user | $5.25B annual revenue |
+| **[Informatica Intelligent Data Management Cloud (IDMC)](https://informatica.com)** | Comprehensive cloud EIM platform powered by CLAIRE AI offering Master Data Management (MDM), Cloud Data Governance & Catalog, Data Quality, and high-scale Data Integration. | ~$100,000+/year (baseline enterprise IPU bundle on AWS Marketplace) | Free Data Loader ($0, up to 20M rows/month or ~10 compute hours); 14-day Pro trial for IDMC modules | $1.64B annual revenue |
+| **[Qlik Talend Cloud (Data Integration & Quality)](https://qlik.com)** | Unified EIM platform combining real-time CDC data integration, automated data quality profiling, Talend Trust Score™, and active metadata cataloging. | ~$6,000/year (Starter Edition, 12-month contract) | 14-day free trial (no credit card required); Starter tier capped at 50 GB data moved/month | ~$700M–$750M+ annual revenue |
+| **[Precisely (Data Integrity Suite)](https://precisely.com)** | Enterprise data integrity platform uniting Master Data Management, data quality, data governance, spatial location intelligence, and curated data enrichment. | Modular annual subscription (custom quote; contract management starts ~$49/user/month) | Free developer/API trial account (sandbox only, restricted transaction throughput; enterprise suite via PoC only) | ~$600M–$750M annual revenue ($3.5B valuation) |
+| **[Boomi Enterprise Platform](https://boomi.com)** | Cloud-native iPaaS and information management suite combining low-code application/data integration, Master Data Hub synchronization, API management, and B2B/EDI workflows. | $99/month (Pay-As-You-Go) + ~$0.05 per Boomi Message | 30-day free trial (core integration, low-code mapping, and basic API management) | $500M+ ARR ($4B valuation) |
+| **[Collibra Data Intelligence Platform](https://collibra.com)** | Enterprise data governance, active metadata catalog, automated lineage, and data privacy platform providing business glossaries, stewardship workflows, and AI governance policies. | ~$150,000–$170,000/year (baseline enterprise entry package on AWS Marketplace) | No self-serve free trial or free tier (guided sales PoC only; standard packages include ~20 Creator seats & unlimited Viewers) | $100M+ ARR ($5.25B valuation) |
+| **[Alation](https://alation.com)** | Enterprise data intelligence and active data catalog platform featuring behavioral usage analytics, automated lineage, policy management, and AI-assisted data discovery. | ~$60,000/year (base platform on AWS Marketplace; ~$150,000–$200,000+/year typical rollout) | No self-serve free trial or free tier (guided sales PoC only; restricted user seats and data source connectors) | $100M–$110M+ ARR ($1.7B valuation) |
+| **[Ataccama ONE](https://ataccama.com)** | AI-powered unified data management platform combining automated data quality, Master Data Management, reference data, data catalog, and lineage in a single fabric. | ~$90,000/year (entry-level Essential tier; ~$133,100/year median contract) | No self-serve free trial or free tier (guided sales PoC only; unlimited read-only consumers on paid plans) | ~$60M–$95M est. annual revenue ($550M valuation) |
 
 
 
